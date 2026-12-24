@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service — PauseLoop</title>
+  <style>
+    :root {
+      --bg: #F5F6F8;
+      --card: #FFFFFF;
+      --border: #E5E9F0;
+      --ink: #0F172A;
+      --muted: #475569;
+      --accent: #0284C7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 32px 20px 64px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 24px; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-size: 20px; letter-spacing: -0.03em; }
+    .brand-pause { font-weight: 700; color: var(--ink); }
+    .brand-loop { font-weight: 500; color: var(--accent); }
+    .lang-toggle { display: inline-flex; background: #EDF1F7; padding: 4px; border-radius: 999px; border: 1px solid var(--border); }
+    .lang-btn {
+      border: 0; background: transparent; color: var(--muted); font-weight: 600; font-size: 13px;
+      padding: 6px 14px; border-radius: 999px; cursor: pointer;
+    }
+    .lang-btn.active { background: var(--card); color: var(--accent); box-shadow: 0 1px 2px rgba(15,23,42,0.06); }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 22px;
+      padding: 28px; margin-bottom: 18px;
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; line-height: 1.25; }
+    h2 { margin: 24px 0 8px; font-size: 18px; color: var(--ink); }
+    .meta { color: var(--muted); font-size: 14px; margin: 0 0 18px; }
+    p, li { color: var(--muted); }
+    ul { padding-left: 20px; margin: 8px 0 14px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-decoration: none; }
+    footer { margin-top: 24px; font-size: 13px; color: var(--muted); text-align: center; }
+    [data-lang="vi"] { display: none; }
+    body.vi [data-lang="en"] { display: none; }
+    body.vi [data-lang="vi"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <svg width="26" height="26" viewBox="0 0 108 108" aria-hidden="true">
+          <defs>
+            <linearGradient id="plRing" x1="80%" y1="15%" x2="20%" y2="85%">
+              <stop offset="0%" stop-color="#38BDF8" />
+              <stop offset="100%" stop-color="#0284C7" />
+            </linearGradient>
+          </defs>
+          <path d="M84.4,37.8 A34.5,34.5 0 1,1 69.1,23.0" fill="none" stroke="url(#plRing)" stroke-width="11" stroke-linecap="round"/>
+          <rect x="40.5" y="39.5" width="9" height="29" rx="4.5" fill="#0F172A"/>
+          <rect x="58.5" y="39.5" width="9" height="29" rx="4.5" fill="#0F172A"/>
+        </svg>
+        <span><span class="brand-pause">Pause</span><span class="brand-loop">Loop</span></span>
+      </a>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button id="btn-en" class="lang-btn active" onclick="setLang('en')">English</button>
+        <button id="btn-vi" class="lang-btn" onclick="setLang('vi')">Tiếng Việt</button>
+      </div>
+    </header>
+
+    <main class="card">
+      <div data-lang="en">
+        <h1>Terms of Service</h1>
+        <p class="meta">Effective Date: December 23, 2026 · App: PauseLoop (Android)</p>
+        <p>By downloading or using PauseLoop, you agree to these Terms of Service. PauseLoop is a personal digital wellbeing and focus helper designed to add mindful pauses before opening user-selected apps.</p>
+
+        <h2>1. Free &amp; PauseLoop Pro Tiers</h2>
+        <ul>
+          <li><strong>Free Tier:</strong> Includes shielding 1 selected app (with escalating pauses, daily open limit, post-session cooldown, 25-minute Focus Sprints, 1 weekly Break Pass, and 7-day local stats).</li>
+          <li><strong>PauseLoop Pro:</strong> Unlocks unlimited protected apps, 45m/90m Focus Sprints, customizable Bedtime &amp; Deep Work schedules (with Strict Lock), Anti-Autopilot unlock modes, 3 weekly Break Passes, 90-day Focus Receipt history &amp; PNG export, and full Home Screen widget stats.</li>
+        </ul>
+
+        <h2>2. Free Trial, Auto-Renewal &amp; Cancellation</h2>
+        <ul>
+          <li>If you start an Annual subscription with a <strong>7-day free trial</strong>, you will not be charged during the trial period. Unless you cancel at least 24 hours before the trial ends, Google Play will automatically charge the displayed Annual rate and renew annually.</li>
+          <li>Monthly subscriptions renew automatically each month unless cancelled at least 24 hours before the end of the current billing period.</li>
+          <li>You can manage or cancel your subscription at any time via <strong>Google Play Store → Profile → Payments &amp; subscriptions → Subscriptions</strong>. Deleting the app does not cancel a Google Play subscription.</li>
+          <li><strong>Lifetime One-Time Unlock:</strong> Grants permanent access to PauseLoop Pro features on Android under the purchasing Google Play account for the commercial lifetime of the PauseLoop app, with no recurring billing.</li>
+          <li>Refunds are handled according to Google Play's standard refund policy.</li>
+        </ul>
+
+        <h2>3. Strict Lock &amp; Emergency Unlock Responsibility</h2>
+        <p>PauseLoop's Strict Lock modes (Focus Sprints, Strict Schedules, Daily Budgets, and Cooldowns) are voluntary self-discipline tools. You should <strong>never</strong> add emergency calling, medical, or critical safety apps to your shielded list. Every Strict Lock screen includes a built-in 60-second Emergency Unlock override, and you can also disable Accessibility access anytime in Android Settings. PauseLoop is provided "as is" and is not liable for missed notifications, messages, or delayed access to apps you chose to shield.</p>
+
+        <h2>4. Device &amp; OS Limitations</h2>
+        <p>Some Android manufacturers apply aggressive background battery restrictions that may pause background accessibility services. PauseLoop provides in-app battery optimization guidance, but uninterrupted interception depends on your device's OS settings.</p>
+
+        <h2>5. Updates &amp; Contact</h2>
+        <p>We may update these Terms as PauseLoop evolves. Continued use after updates constitutes acceptance. Questions? Email <a href="mailto:phungkhanh010203@gmail.com">phungkhanh010203@gmail.com</a>.</p>
+      </div>
+
+      <div data-lang="vi">
+        <h1>Điều khoản sử dụng</h1>
+        <p class="meta">Ngày hiệu lực: 23/12/2026 · Ứng dụng: PauseLoop (Android)</p>
+        <p>Khi tải xuống hoặc sử dụng PauseLoop, bạn đồng ý với các Điều khoản sử dụng này. PauseLoop là công cụ hỗ trợ tập trung cá nhân giúp tạo nhịp tạm dừng tỉnh thức trước khi mở các ứng dụng bạn tự chọn.</p>
+
+        <h2>1. Gói Miễn phí &amp; Gói PauseLoop Pro</h2>
+        <ul>
+          <li><strong>Gói Miễn phí:</strong> Bảo vệ 1 ứng dụng đã chọn (kèm nhịp dừng tăng dần, giới hạn lượt mở mỗi ngày, khóa hồi chiêu, Phiên tập trung 25 phút, 1 Thẻ nghỉ mỗi tuần và thống kê 7 ngày trên máy).</li>
+          <li><strong>Gói PauseLoop Pro:</strong> Mở khóa không giới hạn ứng dụng bảo vệ, Phiên tập trung 45p/90p, tùy chỉnh lịch Khiên Giờ Ngủ &amp; Tập Trung Sâu (kèm Khóa cứng), các chế độ Chống lờn tay, 3 Thẻ nghỉ mỗi tuần, lịch sử Hóa đơn tập trung 90 ngày, xuất ảnh PNG và Widget đầy đủ.</li>
+        </ul>
+
+        <h2>2. Dùng thử miễn phí, Tự động gia hạn &amp; Hủy gói</h2>
+        <ul>
+          <li>Khi đăng ký Gói Năm kèm <strong>7 ngày dùng thử miễn phí</strong>, bạn không bị trừ tiền trong 7 ngày đầu. Nếu không hủy ít nhất 24 giờ trước khi hết hạn dùng thử, Google Play sẽ tự động thu phí Gói Năm theo mức giá hiển thị và gia hạn hằng năm.</li>
+          <li>Gói Tháng tự động gia hạn hằng tháng trừ khi bạn hủy ít nhất 24 giờ trước khi kết thúc chu kỳ hiện tại.</li>
+          <li>Bạn có thể quản lý hoặc hủy gói bất kỳ lúc nào tại <strong>Google Play Store → Hồ sơ → Thanh toán và gói thuê bao → Gói thuê bao</strong>. Việc gỡ cài đặt ứng dụng không tự động hủy gói đăng ký trên Google Play.</li>
+          <li><strong>Gói Mở khóa Trọn đời (Trả 1 lần):</strong> Cấp quyền sử dụng vĩnh viễn các tính năng PauseLoop Pro trên Android gắn với tài khoản Google Play đã mua trong suốt vòng đời thương mại của ứng dụng, không gia hạn định kỳ.</li>
+          <li>Mọi yêu cầu hoàn tiền tuân theo chính sách hoàn tiền tiêu chuẩn của Google Play.</li>
+        </ul>
+
+        <h2>3. Trách nhiệm khi dùng Chế độ Khóa cứng &amp; Mở khóa khẩn cấp</h2>
+        <p>Các chế độ Khóa cứng (Phiên tập trung, Lịch khóa cứng, Định mức ngày và Hồi chiêu) là công cụ tự rèn luyện kỷ luật hoàn toàn tự nguyện. Bạn <strong>không nên</strong> thêm ứng dụng gọi điện khẩn cấp, y tế hoặc an toàn thiết yếu vào danh sách chặn. Mọi màn hình Khóa cứng đều có sẵn lối Mở khóa khẩn cấp sau 60 giây, và bạn luôn có thể tắt quyền Trợ năng trong Cài đặt Android. PauseLoop được cung cấp theo nguyên trạng và không chịu trách nhiệm đối với tin nhắn, thông báo hoặc việc truy cập chậm vào các ứng dụng bạn tự chọn khóa.</p>
+
+        <h2>4. Giới hạn hệ điều hành &amp; Thiết bị</h2>
+        <p>Một số hãng điện thoại Android áp dụng cơ chế tiết kiệm pin nền nghiêm ngặt có thể tạm dừng dịch vụ Trợ năng. PauseLoop có sẵn hướng dẫn tối ưu pin trong ứng dụng, tuy nhiên độ ổn định liên tục phụ thuộc vào cài đặt hệ thống trên máy của bạn.</p>
+
+        <h2>5. Cập nhật &amp; Liên hệ</h2>
+        <p>Chúng tôi có thể cập nhật Điều khoản này khi PauseLoop phát triển thêm tính năng. Mọi thắc mắc vui lòng gửi về <a href="mailto:phungkhanh010203@gmail.com">phungkhanh010203@gmail.com</a>.</p>
+      </div>
+    </main>
+
+    <footer>
+      <p><a href="index.html">PauseLoop</a> · <a href="privacy.html">Privacy / Quyền riêng tư</a></p>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('vi', lang === 'vi');
+      document.documentElement.lang = lang;
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
+      try { localStorage.setItem('pauseloop_docs_lang', lang); } catch (e) {}
+    }
+    (function() {
+      const saved = (function() { try { return localStorage.getItem('pauseloop_docs_lang'); } catch (e) { return null; } })();
+      const initial = saved || ((navigator.language || '').toLowerCase().startsWith('vi') ? 'vi' : 'en');
+      setLang(initial);
+    })();
+  </script>
+</body>
+</html>
