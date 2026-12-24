@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — PauseLoop</title>
+  <style>
+    :root {
+      --bg: #F5F6F8;
+      --card: #FFFFFF;
+      --border: #E5E9F0;
+      --ink: #0F172A;
+      --muted: #475569;
+      --accent: #0284C7;
+      --disclosure-bg: #F1F5F9;
+      --disclosure-border: #CBD5E1;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 32px 20px 64px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 24px; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-size: 20px; letter-spacing: -0.03em; }
+    .brand-pause { font-weight: 700; color: var(--ink); }
+    .brand-loop { font-weight: 500; color: var(--accent); }
+    .lang-toggle { display: inline-flex; background: #EDF1F7; padding: 4px; border-radius: 999px; border: 1px solid var(--border); }
+    .lang-btn {
+      border: 0; background: transparent; color: var(--muted); font-weight: 600; font-size: 13px;
+      padding: 6px 14px; border-radius: 999px; cursor: pointer;
+    }
+    .lang-btn.active { background: var(--card); color: var(--accent); box-shadow: 0 1px 2px rgba(15,23,42,0.06); }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 22px;
+      padding: 28px; margin-bottom: 18px;
+    }
+    .disclosure {
+      background: var(--disclosure-bg); border: 1px solid var(--disclosure-border);
+      border-radius: 16px; padding: 18px 20px; margin: 18px 0;
+    }
+    .disclosure-title { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; color: var(--accent); text-transform: uppercase; margin: 0 0 8px; }
+    h1 { margin: 0 0 6px; font-size: 28px; line-height: 1.25; }
+    h2 { margin: 24px 0 8px; font-size: 18px; color: var(--ink); }
+    .meta { color: var(--muted); font-size: 14px; margin: 0 0 18px; }
+    p, li { color: var(--muted); }
+    ul { padding-left: 20px; margin: 8px 0 14px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-decoration: none; }
+    footer { margin-top: 24px; font-size: 13px; color: var(--muted); text-align: center; }
+    [data-lang="vi"] { display: none; }
+    body.vi [data-lang="en"] { display: none; }
+    body.vi [data-lang="vi"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <svg width="26" height="26" viewBox="0 0 108 108" aria-hidden="true">
+          <defs>
+            <linearGradient id="plRing" x1="80%" y1="15%" x2="20%" y2="85%">
+              <stop offset="0%" stop-color="#38BDF8" />
+              <stop offset="100%" stop-color="#0284C7" />
+            </linearGradient>
+          </defs>
+          <path d="M84.4,37.8 A34.5,34.5 0 1,1 69.1,23.0" fill="none" stroke="url(#plRing)" stroke-width="11" stroke-linecap="round"/>
+          <rect x="40.5" y="39.5" width="9" height="29" rx="4.5" fill="#0F172A"/>
+          <rect x="58.5" y="39.5" width="9" height="29" rx="4.5" fill="#0F172A"/>
+        </svg>
+        <span><span class="brand-pause">Pause</span><span class="brand-loop">Loop</span></span>
+      </a>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button id="btn-en" class="lang-btn active" onclick="setLang('en')">English</button>
+        <button id="btn-vi" class="lang-btn" onclick="setLang('vi')">Tiếng Việt</button>
+      </div>
+    </header>
+
+    <main class="card">
+      <div data-lang="en">
+        <h1>Privacy Policy</h1>
+        <p class="meta">Effective Date: December 23, 2026 · App Package: <code>com.pauseloop</code></p>
+        <p>PauseLoop is built on a local-first privacy architecture. App usage, blocked-app lists, schedules, Focus Sprints, and Focus Receipts stay on your device. No accounts. Never reads screen content. Zero ads.</p>
+
+        <div class="disclosure">
+          <p class="disclosure-title">Android AccessibilityService API Prominent Disclosure</p>
+          <p style="margin:0;color:var(--ink)">
+            PauseLoop uses the Android <strong>AccessibilityService API</strong> strictly on-device for one core purpose: detecting when the foreground window switches to an app you explicitly selected to shield, so PauseLoop can immediately display your breathing pause, Focus Sprint Strict Lock, or daily budget screen.
+          </p>
+          <ul style="margin-top:10px;margin-bottom:0">
+            <li><code>android:canRetrieveWindowContent</code> is permanently set to <code>false</code>.</li>
+            <li>PauseLoop listens only to <code>TYPE_WINDOW_STATE_CHANGED</code> events.</li>
+            <li>PauseLoop <strong>never</strong> reads, inspects, records, stores, or transmits screen text, messages, passwords, notifications, URLs, keystrokes, or any content inside your apps.</li>
+            <li>No accessibility data or blocked-app package names ever leave your phone.</li>
+            <li>You can disable or revoke Accessibility access at any time in <strong>Android Settings → Accessibility → PauseLoop</strong>.</li>
+          </ul>
+        </div>
+
+        <h2>1. On-Device Data Storage</h2>
+        <p>All behavioral settings and mindfulness statistics — including your selected apps, per-app daily limits and cooldowns, Focus Sprint timers, schedules, Landing Pad notes, and 7-day / 90-day Focus Receipt history — are stored exclusively on your device using Android Jetpack DataStore. PauseLoop does not require an account, email address, or cloud sync, and operates with Android auto-backup disabled for local shield data.</p>
+
+        <h2>2. Device Sensors &amp; Local Notifications</h2>
+        <ul>
+          <li><strong>Accelerometer (Bedtime Face-Down Mode):</strong> Used locally and transiently only while the Bedtime pause screen is visible to detect when the device is placed face-down for 10 seconds. Sensor readings are never saved or transmitted.</li>
+          <li><strong>Notifications (Optional):</strong> If you opt into Day 2 progress notes or a 7-day free trial Day 5 reminder, notifications are scheduled locally via Android WorkManager and never require push servers.</li>
+        </ul>
+
+        <h2>3. In-App Purchases &amp; Subscriptions</h2>
+        <p>Optional PauseLoop Pro subscriptions and one-time Lifetime unlocks are processed securely by <strong>Google Play Billing</strong> and managed via <strong>RevenueCat</strong>. RevenueCat receives anonymous app user identifiers and Google Play purchase receipts solely to validate your Pro entitlement status and support restoring purchases across reinstalls. PauseLoop never receives your credit card or banking information, and never shares your blocked apps or usage history with RevenueCat or any third party.</p>
+
+        <h2>4. Zero Ads &amp; Zero Data Selling</h2>
+        <p>PauseLoop contains zero third-party advertising SDKs, zero cross-app tracking, and never sells or rents user data.</p>
+
+        <h2>5. Data Deletion &amp; Control</h2>
+        <p>Because your usage history and app rules live solely on your device, you can permanently delete all local PauseLoop data at any time by clearing app storage in Android Settings or uninstalling PauseLoop. To manage or cancel subscriptions, visit Google Play → Payments &amp; subscriptions.</p>
+
+        <h2>6. Children's Privacy</h2>
+        <p>PauseLoop is a general-audience productivity tool and does not knowingly collect personal information from children under 13 (or applicable age of digital consent).</p>
+
+        <h2>7. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy or how PauseLoop protects your privacy, contact us at <a href="mailto:phungkhanh010203@gmail.com">phungkhanh010203@gmail.com</a>.</p>
+      </div>
+
+      <div data-lang="vi">
+        <h1>Chính sách quyền riêng tư</h1>
+        <p class="meta">Ngày hiệu lực: 23/12/2026 · Mã gói ứng dụng: <code>com.pauseloop</code></p>
+        <p>PauseLoop được xây dựng theo nguyên tắc ưu tiên lưu trữ cục bộ trên thiết bị. Dữ liệu dùng app, danh sách ứng dụng chặn, lịch trình, Phiên tập trung và Hóa đơn tập trung đều ở ngay trên máy bạn. Không tài khoản. Không đọc nội dung màn hình. Không quảng cáo.</p>
+
+        <div class="disclosure">
+          <p class="disclosure-title">Công bố nổi bật về Android AccessibilityService API</p>
+          <p style="margin:0;color:var(--ink)">
+            PauseLoop chỉ sử dụng <strong>AccessibilityService API</strong> của Android ngay trên thiết bị cho một mục đích cốt lõi duy nhất: nhận diện khi cửa sổ hiện tại chuyển sang ứng dụng mà bạn đã chủ động chọn bảo vệ, nhằm hiển thị màn hình tạm dừng hít thở, Khóa cứng Phiên tập trung hoặc thông báo định mức mở trong ngày.
+          </p>
+          <ul style="margin-top:10px;margin-bottom:0">
+            <li>Thuộc tính <code>android:canRetrieveWindowContent</code> được tắt vĩnh viễn (<code>false</code>).</li>
+            <li>PauseLoop chỉ lắng nghe sự kiện chuyển cửa sổ <code>TYPE_WINDOW_STATE_CHANGED</code>.</li>
+            <li>PauseLoop <strong>tuyệt đối không</strong> đọc, thu thập, lưu trữ hay truyền đi văn bản trên màn hình, tin nhắn, mật khẩu, thông báo, đường dẫn web, phím bấm hay bất kỳ nội dung nào bên trong ứng dụng của bạn.</li>
+            <li>Không có dữ liệu trợ năng hay danh sách ứng dụng chặn nào rời khỏi điện thoại của bạn.</li>
+            <li>Bạn có thể tắt hoặc thu hồi quyền Trợ năng bất kỳ lúc nào trong <strong>Cài đặt Android → Hỗ trợ tiếp cận / Trợ năng → PauseLoop</strong>.</li>
+          </ul>
+        </div>
+
+        <h2>1. Lưu trữ cục bộ trên thiết bị</h2>
+        <p>Mọi thiết lập và thống kê tỉnh thức — bao gồm danh sách ứng dụng bảo vệ, giới hạn lượt mở &amp; thời gian hồi chiêu, Phiên tập trung, lịch trình, ghi chú Việc cần làm tiếp và lịch sử Hóa đơn tập trung 7 ngày / 90 ngày — đều được lưu độc quyền trên điện thoại bằng Android Jetpack DataStore. PauseLoop không yêu cầu tạo tài khoản, email hay đồng bộ đám mây.</p>
+
+        <h2>2. Cảm biến thiết bị &amp; Thông báo cục bộ</h2>
+        <ul>
+          <li><strong>Cảm biến gia tốc (Chế độ úp máy ban đêm):</strong> Chỉ hoạt động cục bộ trong lúc màn hình tạm dừng Giờ Ngủ đang mở để nhận biết khi bạn úp điện thoại trong 10 giây. Dữ liệu cảm biến không bao giờ được lưu hay gửi ra ngoài.</li>
+          <li><strong>Thông báo (Tùy chọn):</strong> Nếu bạn bật ghi chú tiến độ sau 2 ngày hoặc nhắc Ngày 5 khi dùng thử Pro 7 ngày, thông báo được lên lịch cục bộ qua Android WorkManager mà không cần máy chủ gửi thông báo đẩy.</li>
+        </ul>
+
+        <h2>3. Mua hàng trong ứng dụng &amp; Gói đăng ký</h2>
+        <p>Gói PauseLoop Pro (tháng/năm) và gói mở khóa trọn đời được xử lý an toàn qua <strong>Google Play Billing</strong> và quản lý trạng thái bản quyền qua <strong>RevenueCat</strong>. RevenueCat chỉ nhận mã định danh ứng dụng ẩn danh và biên lai giao dịch Google Play nhằm xác thực quyền Pro và hỗ trợ khôi phục gói mua khi cài lại máy. PauseLoop không bao giờ nhận thông tin thẻ ngân hàng của bạn và không bao giờ chia sẻ danh sách ứng dụng chặn hay lịch sử sử dụng với RevenueCat hoặc bất kỳ bên thứ ba nào.</p>
+
+        <h2>4. Không quảng cáo &amp; Không bán dữ liệu</h2>
+        <p>PauseLoop không tích hợp bất kỳ SDK quảng cáo bên thứ ba nào, không theo dõi chéo ứng dụng và không bao giờ bán hay cho thuê dữ liệu người dùng.</p>
+
+        <h2>5. Xóa dữ liệu &amp; Quyền kiểm soát</h2>
+        <p>Vì toàn bộ dữ liệu sử dụng và luật chặn nằm ngay trên máy bạn, bạn có thể xóa vĩnh viễn mọi dữ liệu cục bộ của PauseLoop bất kỳ lúc nào bằng cách xóa bộ nhớ ứng dụng trong Cài đặt Android hoặc gỡ cài đặt PauseLoop. Để quản lý hoặc hủy gói đăng ký, vào Google Play → Thanh toán và gói thuê bao.</p>
+
+        <h2>6. Quyền riêng tư trẻ em</h2>
+        <p>PauseLoop là công cụ hỗ trợ tập trung dành cho người dùng phổ thông và không chủ ý thu thập thông tin cá nhân của trẻ em dưới 13 tuổi.</p>
+
+        <h2>7. Liên hệ</h2>
+        <p>Nếu bạn có câu hỏi về Chính sách quyền riêng tư này, vui lòng liên hệ <a href="mailto:phungkhanh010203@gmail.com">phungkhanh010203@gmail.com</a>.</p>
+      </div>
+    </main>
+
+    <footer>
+      <p><a href="index.html">PauseLoop</a> · <a href="terms.html">Terms / Điều khoản</a></p>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('vi', lang === 'vi');
+      document.documentElement.lang = lang;
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
+      try { localStorage.setItem('pauseloop_docs_lang', lang); } catch (e) {}
+    }
+    (function() {
+      const saved = (function() { try { return localStorage.getItem('pauseloop_docs_lang'); } catch (e) { return null; } })();
+      const initial = saved || ((navigator.language || '').toLowerCase().startsWith('vi') ? 'vi' : 'en');
+      setLang(initial);
+    })();
+  </script>
+</body>
+</html>
