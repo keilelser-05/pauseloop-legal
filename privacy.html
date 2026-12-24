@@ -82,7 +82,7 @@
     <main class="card">
       <div data-lang="en">
         <h1>Privacy Policy</h1>
-        <p class="meta">Effective Date: December 23, 2026 · App Package: <code>com.pauseloop</code></p>
+        <p class="meta">Effective Date: December 24, 2026 · Packages: <code>com.pauseloop</code> (Android) · <code>com.pauseloop.app</code> (iOS)</p>
         <p>PauseLoop is built on a local-first privacy architecture. App usage, blocked-app lists, schedules, Focus Sprints, and Focus Receipts stay on your device. No accounts. Never reads screen content. Zero ads.</p>
 
         <div class="disclosure">
@@ -99,23 +99,35 @@
           </ul>
         </div>
 
+        <div class="disclosure">
+          <p class="disclosure-title">Apple Screen Time API (FamilyControls / ManagedSettings) &amp; Apple Shortcuts Disclosure (iOS)</p>
+          <p style="margin:0;color:var(--ink)">
+            On iPhone, PauseLoop uses <strong>Apple Shortcuts (AppIntents)</strong> and, when enabled, Apple's <strong>Screen Time API</strong> (<code>FamilyControls</code>, <code>ManagedSettings</code>, and <code>DeviceActivity</code>) strictly on-device to present your mindful breathing pause or Focus Sprint shield.
+          </p>
+          <ul style="margin-top:10px;margin-bottom:0">
+            <li>All app selections, pause logs, schedules, and shield rules remain 100% local inside your device's private App Group storage (<code>group.com.pauseloop.app</code>).</li>
+            <li>Apple's Screen Time framework exposes only opaque, privacy-preserving system tokens; PauseLoop collects <strong>zero</strong> browsing history, message content, or app-usage telemetry.</li>
+            <li>You can revoke Screen Time access or disable Shortcuts automations anytime in <strong>iPhone Settings → Screen Time</strong> or the <strong>Shortcuts</strong> app.</li>
+          </ul>
+        </div>
+
         <h2>1. On-Device Data Storage</h2>
-        <p>All behavioral settings and mindfulness statistics — including your selected apps, per-app daily limits and cooldowns, Focus Sprint timers, schedules, Landing Pad notes, and 7-day / 90-day Focus Receipt history — are stored exclusively on your device using Android Jetpack DataStore. PauseLoop does not require an account, email address, or cloud sync, and operates with Android auto-backup disabled for local shield data.</p>
+        <p>All behavioral settings and mindfulness statistics — including your selected apps, per-app daily limits and cooldowns, Focus Sprint timers, schedules, Landing Pad notes, and 7-day / 90-day Focus Receipt history — are stored exclusively on your device (Android Jetpack DataStore on Android; private App Group <code>UserDefaults</code> on iOS). PauseLoop does not require an account, email address, or cloud sync.</p>
 
         <h2>2. Device Sensors &amp; Local Notifications</h2>
         <ul>
           <li><strong>Accelerometer (Bedtime Face-Down Mode):</strong> Used locally and transiently only while the Bedtime pause screen is visible to detect when the device is placed face-down for 10 seconds. Sensor readings are never saved or transmitted.</li>
-          <li><strong>Notifications (Optional):</strong> If you opt into Day 2 progress notes or a 7-day free trial Day 5 reminder, notifications are scheduled locally via Android WorkManager and never require push servers.</li>
+          <li><strong>Notifications (Optional):</strong> If you opt into Focus Sprint alerts, Day 2 progress notes, or a 7-day free trial Day 5 reminder, notifications are scheduled locally on your device (Android WorkManager / iOS <code>UNUserNotificationCenter</code>) without push servers.</li>
         </ul>
 
         <h2>3. In-App Purchases &amp; Subscriptions</h2>
-        <p>Optional PauseLoop Pro subscriptions and one-time Lifetime unlocks are processed securely by <strong>Google Play Billing</strong> and managed via <strong>RevenueCat</strong>. RevenueCat receives anonymous app user identifiers and Google Play purchase receipts solely to validate your Pro entitlement status and support restoring purchases across reinstalls. PauseLoop never receives your credit card or banking information, and never shares your blocked apps or usage history with RevenueCat or any third party.</p>
+        <p>Optional PauseLoop Pro subscriptions and one-time Lifetime unlocks are processed securely by <strong>Google Play Billing</strong> (Android) or the <strong>Apple App Store</strong> (iOS) and managed via <strong>RevenueCat</strong>. RevenueCat receives anonymous app user identifiers and store purchase receipts solely to validate your Pro entitlement status and support restoring purchases across reinstalls. PauseLoop never receives your credit card or banking information, and never shares your blocked apps or usage history with RevenueCat or any third party.</p>
 
         <h2>4. Zero Ads &amp; Zero Data Selling</h2>
         <p>PauseLoop contains zero third-party advertising SDKs, zero cross-app tracking, and never sells or rents user data.</p>
 
         <h2>5. Data Deletion &amp; Control</h2>
-        <p>Because your usage history and app rules live solely on your device, you can permanently delete all local PauseLoop data at any time by clearing app storage in Android Settings or uninstalling PauseLoop. To manage or cancel subscriptions, visit Google Play → Payments &amp; subscriptions.</p>
+        <p>Because your usage history and app rules live solely on your device, you can permanently delete all local PauseLoop data at any time by clearing app storage or uninstalling PauseLoop. To manage or cancel subscriptions, visit <strong>Google Play → Payments &amp; subscriptions</strong> (Android) or <strong>iPhone Settings → Apple Account → Subscriptions</strong> (iOS).</p>
 
         <h2>6. Children's Privacy</h2>
         <p>PauseLoop is a general-audience productivity tool and does not knowingly collect personal information from children under 13 (or applicable age of digital consent).</p>
@@ -126,7 +138,7 @@
 
       <div data-lang="vi">
         <h1>Chính sách quyền riêng tư</h1>
-        <p class="meta">Ngày hiệu lực: 23/12/2026 · Mã gói ứng dụng: <code>com.pauseloop</code></p>
+        <p class="meta">Ngày hiệu lực: 24/12/2026 · Mã ứng dụng: <code>com.pauseloop</code> (Android) · <code>com.pauseloop.app</code> (iOS)</p>
         <p>PauseLoop được xây dựng theo nguyên tắc ưu tiên lưu trữ cục bộ trên thiết bị. Dữ liệu dùng app, danh sách ứng dụng chặn, lịch trình, Phiên tập trung và Hóa đơn tập trung đều ở ngay trên máy bạn. Không tài khoản. Không đọc nội dung màn hình. Không quảng cáo.</p>
 
         <div class="disclosure">
@@ -143,23 +155,35 @@
           </ul>
         </div>
 
+        <div class="disclosure">
+          <p class="disclosure-title">Công bố về Apple Screen Time API (FamilyControls / ManagedSettings) &amp; Apple Phím tắt (iOS)</p>
+          <p style="margin:0;color:var(--ink)">
+            Trên iPhone, PauseLoop sử dụng <strong>Apple Phím tắt (AppIntents)</strong> và (khi được bật) <strong>Apple Screen Time API</strong> (<code>FamilyControls</code>, <code>ManagedSettings</code>, <code>DeviceActivity</code>) hoàn toàn trên thiết bị để hiển thị màn hình tạm dừng hít thở hoặc khiên Phiên tập trung.
+          </p>
+          <ul style="margin-top:10px;margin-bottom:0">
+            <li>Mọi danh sách ứng dụng chọn, lịch sử tạm dừng và quy tắc bảo vệ đều nằm 100% cục bộ trong vùng lưu trữ App Group trên máy (<code>group.com.pauseloop.app</code>).</li>
+            <li>Screen Time API chỉ cung cấp mã token ẩn danh bảo vệ quyền riêng tư; PauseLoop <strong>tuyệt đối không</strong> thu thập hay gửi ra ngoài lịch sử duyệt web, nội dung ứng dụng hoặc dữ liệu hành vi sử dụng.</li>
+            <li>Bạn có thể tắt quyền Thời gian sử dụng hoặc tắt tự động hóa Phím tắt bất kỳ lúc nào tại <strong>Cài đặt iPhone → Thời gian sử dụng</strong> hoặc ứng dụng <strong>Phím tắt</strong>.</li>
+          </ul>
+        </div>
+
         <h2>1. Lưu trữ cục bộ trên thiết bị</h2>
-        <p>Mọi thiết lập và thống kê tỉnh thức — bao gồm danh sách ứng dụng bảo vệ, giới hạn lượt mở &amp; thời gian hồi chiêu, Phiên tập trung, lịch trình, ghi chú Việc cần làm tiếp và lịch sử Hóa đơn tập trung 7 ngày / 90 ngày — đều được lưu độc quyền trên điện thoại bằng Android Jetpack DataStore. PauseLoop không yêu cầu tạo tài khoản, email hay đồng bộ đám mây.</p>
+        <p>Mọi thiết lập và thống kê tỉnh thức — bao gồm danh sách ứng dụng bảo vệ, giới hạn lượt mở &amp; thời gian hồi chiêu, Phiên tập trung, lịch trình, ghi chú Việc cần làm tiếp và lịch sử Hóa đơn tập trung 7 ngày / 90 ngày — đều được lưu độc quyền trên điện thoại (Android Jetpack DataStore trên Android; App Group <code>UserDefaults</code> trên iOS). PauseLoop không yêu cầu tạo tài khoản, email hay đồng bộ đám mây.</p>
 
         <h2>2. Cảm biến thiết bị &amp; Thông báo cục bộ</h2>
         <ul>
           <li><strong>Cảm biến gia tốc (Chế độ úp máy ban đêm):</strong> Chỉ hoạt động cục bộ trong lúc màn hình tạm dừng Giờ Ngủ đang mở để nhận biết khi bạn úp điện thoại trong 10 giây. Dữ liệu cảm biến không bao giờ được lưu hay gửi ra ngoài.</li>
-          <li><strong>Thông báo (Tùy chọn):</strong> Nếu bạn bật ghi chú tiến độ sau 2 ngày hoặc nhắc Ngày 5 khi dùng thử Pro 7 ngày, thông báo được lên lịch cục bộ qua Android WorkManager mà không cần máy chủ gửi thông báo đẩy.</li>
+          <li><strong>Thông báo (Tùy chọn):</strong> Nếu bạn bật nhắc Phiên tập trung, ghi chú tiến độ Ngày 2 hoặc nhắc Ngày 5 khi dùng thử Pro 7 ngày, thông báo được lên lịch cục bộ ngay trên máy (Android WorkManager / iOS <code>UNUserNotificationCenter</code>) mà không cần máy chủ gửi thông báo đẩy.</li>
         </ul>
 
         <h2>3. Mua hàng trong ứng dụng &amp; Gói đăng ký</h2>
-        <p>Gói PauseLoop Pro (tháng/năm) và gói mở khóa trọn đời được xử lý an toàn qua <strong>Google Play Billing</strong> và quản lý trạng thái bản quyền qua <strong>RevenueCat</strong>. RevenueCat chỉ nhận mã định danh ứng dụng ẩn danh và biên lai giao dịch Google Play nhằm xác thực quyền Pro và hỗ trợ khôi phục gói mua khi cài lại máy. PauseLoop không bao giờ nhận thông tin thẻ ngân hàng của bạn và không bao giờ chia sẻ danh sách ứng dụng chặn hay lịch sử sử dụng với RevenueCat hoặc bất kỳ bên thứ ba nào.</p>
+        <p>Gói PauseLoop Pro (tháng/năm) và gói mở khóa trọn đời được xử lý an toàn qua <strong>Google Play Billing</strong> (Android) hoặc <strong>Apple App Store</strong> (iOS) và quản lý trạng thái bản quyền qua <strong>RevenueCat</strong>. RevenueCat chỉ nhận mã định danh ứng dụng ẩn danh và biên lai giao dịch từ cửa hàng nhằm xác thực quyền Pro và hỗ trợ khôi phục gói mua khi cài lại máy. PauseLoop không bao giờ nhận thông tin thẻ ngân hàng của bạn và không bao giờ chia sẻ danh sách ứng dụng chặn hay lịch sử sử dụng với RevenueCat hoặc bất kỳ bên thứ ba nào.</p>
 
         <h2>4. Không quảng cáo &amp; Không bán dữ liệu</h2>
         <p>PauseLoop không tích hợp bất kỳ SDK quảng cáo bên thứ ba nào, không theo dõi chéo ứng dụng và không bao giờ bán hay cho thuê dữ liệu người dùng.</p>
 
         <h2>5. Xóa dữ liệu &amp; Quyền kiểm soát</h2>
-        <p>Vì toàn bộ dữ liệu sử dụng và luật chặn nằm ngay trên máy bạn, bạn có thể xóa vĩnh viễn mọi dữ liệu cục bộ của PauseLoop bất kỳ lúc nào bằng cách xóa bộ nhớ ứng dụng trong Cài đặt Android hoặc gỡ cài đặt PauseLoop. Để quản lý hoặc hủy gói đăng ký, vào Google Play → Thanh toán và gói thuê bao.</p>
+        <p>Vì toàn bộ dữ liệu sử dụng và luật chặn nằm ngay trên máy bạn, bạn có thể xóa vĩnh viễn mọi dữ liệu cục bộ của PauseLoop bất kỳ lúc nào bằng cách xóa bộ nhớ ứng dụng hoặc gỡ cài đặt PauseLoop. Để quản lý hoặc hủy gói đăng ký, vào <strong>Google Play → Thanh toán và gói thuê bao</strong> (Android) hoặc <strong>Cài đặt iPhone → Tài khoản Apple → Đăng ký</strong> (iOS).</p>
 
         <h2>6. Quyền riêng tư trẻ em</h2>
         <p>PauseLoop là công cụ hỗ trợ tập trung dành cho người dùng phổ thông và không chủ ý thu thập thông tin cá nhân của trẻ em dưới 13 tuổi.</p>
