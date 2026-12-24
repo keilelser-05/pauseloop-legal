@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PauseLoop — Calm Focus &amp; Legal Hub</title>
+  <style>
+    :root {
+      --bg: #F5F6F8;
+      --card: #FFFFFF;
+      --border: #E5E9F0;
+      --ink: #0F172A;
+      --muted: #475569;
+      --accent: #0284C7;
+      --accent-soft: #E0F2FE;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 28px; }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-size: 22px; letter-spacing: -0.03em; }
+    .brand-pause { font-weight: 700; color: var(--ink); }
+    .brand-loop { font-weight: 500; color: var(--accent); }
+    .lang-toggle { display: inline-flex; background: #EDF1F7; padding: 4px; border-radius: 999px; border: 1px solid var(--border); }
+    .lang-btn {
+      border: 0; background: transparent; color: var(--muted); font-weight: 600; font-size: 13px;
+      padding: 6px 14px; border-radius: 999px; cursor: pointer;
+    }
+    .lang-btn.active { background: var(--card); color: var(--accent); box-shadow: 0 1px 2px rgba(15,23,42,0.06); }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 22px;
+      padding: 28px; margin-bottom: 18px;
+    }
+    h1 { margin: 0 0 10px; font-size: 28px; line-height: 1.25; }
+    p { margin: 0 0 14px; color: var(--muted); }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 6px; }
+    .pill { background: var(--accent-soft); color: var(--accent); font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 999px; }
+    .links { display: grid; gap: 12px; margin-top: 18px; }
+    .link-card {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 18px 20px; background: var(--card); border: 1px solid var(--border);
+      border-radius: 18px; text-decoration: none; color: var(--ink); font-weight: 600;
+      transition: border-color 0.15s ease;
+    }
+    .link-card:hover { border-color: var(--accent); }
+    .link-card span { color: var(--accent); font-size: 14px; }
+    footer { margin-top: 28px; font-size: 13px; color: var(--muted); text-align: center; }
+    footer a { color: var(--accent); text-decoration: none; }
+    [data-lang="vi"] { display: none; }
+    body.vi [data-lang="en"] { display: none; }
+    body.vi [data-lang="vi"] { display: block; }
+    body.vi span[data-lang="vi"] { display: inline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <svg width="28" height="28" viewBox="0 0 108 108" aria-hidden="true">
+          <defs>
+            <linearGradient id="plRing" x1="80%" y1="15%" x2="20%" y2="85%">
+              <stop offset="0%" stop-color="#38BDF8" />
+              <stop offset="100%" stop-color="#0284C7" />
+            </linearGradient>
+          </defs>
+          <path d="M84.4,37.8 A34.5,34.5 0 1,1 69.1,23.0" fill="none" stroke="url(#plRing)" stroke-width="11" stroke-linecap="round"/>
+          <rect x="40.5" y="39.5" width="9" height="29" rx="4.5" fill="#0F172A"/>
+          <rect x="58.5" y="39.5" width="9" height="29" rx="4.5" fill="#0F172A"/>
+        </svg>
+        <span><span class="brand-pause">Pause</span><span class="brand-loop">Loop</span></span>
+      </a>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button id="btn-en" class="lang-btn active" onclick="setLang('en')">English</button>
+        <button id="btn-vi" class="lang-btn" onclick="setLang('vi')">Tiếng Việt</button>
+      </div>
+    </header>
+
+    <section class="card">
+      <div data-lang="en">
+        <h1>Break autopilot scrolling — calmly, on your own device.</h1>
+        <p>PauseLoop is an Android mindful app blocker built around escalating breathing pauses, Focus Sprints, Strict Lock schedules, and daily open budgets. No accounts, never reads screen content, zero ads.</p>
+        <div class="pills">
+          <span class="pill">100% On-Device Usage Data</span>
+          <span class="pill">Zero Accounts</span>
+          <span class="pill">Zero Ads</span>
+        </div>
+      </div>
+      <div data-lang="vi">
+        <h1>Ngắt cơn lướt vô thức — tĩnh lặng, ngay trên máy bạn.</h1>
+        <p>PauseLoop là ứng dụng hỗ trợ tạm dừng tỉnh thức cho Android với nhịp hít thở tăng dần, Phiên tập trung, lịch Khóa cứng và định mức mở mỗi ngày. Không tài khoản, không đọc nội dung màn hình, không quảng cáo.</p>
+        <div class="pills">
+          <span class="pill">100% Dữ liệu trên máy</span>
+          <span class="pill">Không tài khoản</span>
+          <span class="pill">Không quảng cáo</span>
+        </div>
+      </div>
+    </section>
+
+    <nav class="links">
+      <a class="link-card" href="privacy.html">
+        <span data-lang="en" style="color:var(--ink)">Privacy Policy &amp; Accessibility Disclosure</span>
+        <span data-lang="vi" style="color:var(--ink)">Chính sách quyền riêng tư &amp; Công bố Quyền Trợ năng</span>
+        <span>→</span>
+      </a>
+      <a class="link-card" href="terms.html">
+        <span data-lang="en" style="color:var(--ink)">Terms of Service &amp; Subscription Terms</span>
+        <span data-lang="vi" style="color:var(--ink)">Điều khoản sử dụng &amp; Gói đăng ký</span>
+        <span>→</span>
+      </a>
+    </nav>
+
+    <footer>
+      <p>
+        <span data-lang="en">Support &amp; Privacy Inquiries:</span>
+        <span data-lang="vi">Hỗ trợ &amp; Liên hệ quyền riêng tư:</span>
+        <a href="mailto:phungkhanh010203@gmail.com">phungkhanh010203@gmail.com</a>
+      </p>
+      <p>© 2026 PauseLoop. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('vi', lang === 'vi');
+      document.documentElement.lang = lang;
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
+      try { localStorage.setItem('pauseloop_docs_lang', lang); } catch (e) {}
+    }
+    (function() {
+      const saved = (function() { try { return localStorage.getItem('pauseloop_docs_lang'); } catch (e) { return null; } })();
+      const initial = saved || ((navigator.language || '').toLowerCase().startsWith('vi') ? 'vi' : 'en');
+      setLang(initial);
+    })();
+  </script>
+</body>
+</html>
